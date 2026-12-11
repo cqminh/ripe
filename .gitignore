@@ -1,0 +1,39 @@
+# ===== Build output =====
+/build
+/app/build
+/captures
+.externalNativeBuild
+.cxx
+*.apk
+*.aab
+
+# ===== Gradle / Kotlin cache =====
+.gradle
+.kotlin
+
+# ===== IDE (Android Studio / IntelliJ) =====
+# Bỏ qua cấu hình cá nhân của IDE, chỉ giữ code style chung cho dự án
+*.iml
+.idea/*
+!.idea/codeStyles/
+.DS_Store
+
+# ===== Bí mật: KHÔNG BAO GIỜ commit =====
+# Chứa đường dẫn SDK trên máy bạn, đôi khi chứa API key
+local.properties
+# Khóa ký app khi phát hành lên Play Store
+*.jks
+*.keystore
+keystore.properties
+# API key / biến môi trường
+secrets.properties
+.env
+*.env
+# Firebase (khi nào dùng tới)
+google-services.json
+
+# ===== Cá nhân =====
+# Bài tập Kotlin cơ bản (giai đoạn 0), không thuộc app
+/phase0-kotlin/
+# Cấu hình Claude Code trên máy cá nhân
+.claude/settings.local.json
